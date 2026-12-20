@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use NeuroCardilex in your research, please cite it as below."
+title: "NeuroCardilex: A Machine Learning Framework for Cardiovascular Disease Prediction"
+type: software
+version: 1.0.0
+date-released: 2026-04-18
+license: MIT
+repository-code: "https://github.com/Lexanderous/NeuroCardilex"
+authors:
+  - family-names: Bhattacharya
+    given-names: Debabrata
+    affiliation: "SRM Institute of Science and Technology, Chennai"
+  - family-names: Jakhar
+    given-names: Vishal Singh
+    affiliation: "SRM Institute of Science and Technology, Chennai"
+  - family-names: Agalya
+    given-names: A.
+    affiliation: "SRM Institute of Science and Technology, Chennai"
+keywords:
+  - cardiovascular disease
+  - machine learning
+  - SMOTE
+  - stacking ensemble
+  - clinical decision support
+preferred-citation:
+  type: conference-paper
+  title: "NeuroCardilex: A Machine Learning Framework for Cardiovascular Disease Prediction"
+  authors:
+    - family-names: Agalya
+      given-names: A.
+    - family-names: Bhattacharya
+      given-names: Debabrata
+    - family-names: Jakhar
+      given-names: Vishal Singh
+  conference:
+    name: "IEEE NMIC 2026"
+  year: 2026
+  notes: "Accepted for presentation and publication (IEEE Xplore)."
