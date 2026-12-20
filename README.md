@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🫀 NeuroCardilex
+# NeuroCardilex
 
 ### A Machine Learning Framework for Cardiovascular Disease Prediction
 
@@ -11,13 +11,13 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Code style: ruff](https://img.shields.io/badge/lint-ruff-D7FF64?logo=ruff&logoColor=black)](https://github.com/astral-sh/ruff)
-[![Paper](https://img.shields.io/badge/Paper-IEEE%20NMIC%202026-00629B?logo=ieee&logoColor=white)](#-publication)
+[![Paper](https://img.shields.io/badge/Paper-IEEE%20NMIC%202026-00629B?logo=ieee&logoColor=white)](#publication)
 
 </div>
 
 ---
 
-## 📌 Overview
+## Overview
 
 Cardiovascular diseases (CVDs) are the leading cause of death worldwide. **NeuroCardilex** is a
 reproducible, end-to-end machine-learning pipeline that predicts the presence of cardiovascular
@@ -31,26 +31,26 @@ what it does via tree-based and permutation feature importance.
 > The accompanying research paper was **accepted for presentation and publication at IEEE NMIC-2026**
 > (indexed in IEEE Xplore / Scopus).
 
-### ✨ Highlights
+### Highlights
 
-| | |
+| Feature | Description |
 |---|---|
-| 🧹 **Clinically-informed cleaning** | Removes physiologically impossible records (e.g. BP 16020/80, diastolic ≥ systolic, BMI < 10) — 6.5 % of the raw data |
-| ⚖️ **Leak-free SMOTE** | Dependency-free SMOTE implementation applied *only* to the training split, after scaling |
-| 🤖 **7-model benchmark** | Logistic Regression, Random Forest, Extra Trees, Gradient Boosting, HistGradientBoosting, AdaBoost, Stacking |
-| 🩺 **Medically relevant metrics** | Ranks by F1; reports Recall (sensitivity), Specificity, ROC-AUC and MCC — not just accuracy |
-| 🔍 **Explainability** | Three layers: impurity importance, permutation importance (ΔF1) and cross-model aggregate rank |
-| 📦 **Production-ready packaging** | `pip install`-able package, CLI, saved model bundle, tests and CI on 3 OSes |
+| **Clinically-informed cleaning** | Removes physiologically impossible records (e.g. BP 16020/80, diastolic ≥ systolic, BMI < 10) — 6.5 % of the raw data |
+| **Leak-free SMOTE** | Dependency-free SMOTE implementation applied *only* to the training split, after scaling |
+| **7-model benchmark** | Logistic Regression, Random Forest, Extra Trees, Gradient Boosting, HistGradientBoosting, AdaBoost, Stacking |
+| **Medically relevant metrics** | Ranks by F1; reports Recall (sensitivity), Specificity, ROC-AUC and MCC — not just accuracy |
+| **Explainability** | Three layers: impurity importance, permutation importance (ΔF1) and cross-model aggregate rank |
+| **Production-ready packaging** | `pip install`-able package, CLI, saved model bundle, tests and CI on 3 OSes |
 
 ---
 
-## 📊 Results
+## Results
 
 Test set: 16,357 patients (25 % stratified hold-out, `random_state=42`). Models ranked by F1.
 
 | Model | Accuracy | Precision | Recall | Specificity | F1 | ROC-AUC | MCC |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 🏆 **Stacking Ensemble** | 0.7286 | 0.7502 | **0.6966** | 0.7616 | **0.7224** | 0.7958 | 0.4589 |
+| **Stacking Ensemble (best)** | 0.7286 | 0.7502 | **0.6966** | 0.7616 | **0.7224** | 0.7958 | 0.4589 |
 | Gradient Boosting | 0.7282 | 0.7514 | 0.6932 | 0.7642 | 0.7211 | **0.7960** | 0.4583 |
 | Extra Trees | 0.7274 | 0.7507 | 0.6921 | 0.7637 | 0.7202 | 0.7927 | 0.4567 |
 | HistGradientBoosting | **0.7287** | 0.7552 | 0.6877 | 0.7709 | 0.7199 | 0.7955 | **0.4598** |
@@ -65,7 +65,7 @@ Test set: 16,357 patients (25 % stratified hold-out, `random_state=42`). Models 
   <img src="docs/images/roc_curves.png" width="36%" alt="ROC curves"/>
 </p>
 
-### 🔍 What drives the prediction?
+### What drives the prediction?
 
 Permutation importance on the Stacking Ensemble (mean drop in F1 when a feature is shuffled):
 
@@ -97,7 +97,7 @@ Permutation importance on the Stacking Ensemble (mean drop in F1 when a feature 
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```mermaid
 flowchart LR
@@ -120,7 +120,7 @@ See [`docs/architecture.md`](docs/architecture.md) and [`docs/methodology.md`](d
 
 ---
 
-## 🚀 Quick start
+## Quick start
 
 ```bash
 git clone https://github.com/Lexanderous/NeuroCardilex.git
@@ -186,7 +186,7 @@ print(model.predict({
 
 ---
 
-## 📁 Repository structure
+## Repository structure
 
 ```
 NeuroCardilex/
@@ -210,7 +210,7 @@ NeuroCardilex/
 
 ---
 
-## 🧪 Development
+## Development
 
 ```bash
 pip install -e ".[dev]"
@@ -223,7 +223,7 @@ training run on the real dataset for every push and pull request. See [CONTRIBUT
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [ ] Hyperparameter search (Optuna / Bayesian optimisation) with nested cross-validation
 - [ ] SHAP explanations for per-patient reasoning
@@ -234,7 +234,7 @@ training run on the real dataset for every push and pull request. See [CONTRIBUT
 
 ---
 
-## 📄 Publication
+## Publication
 
 > A. Agalya, D. Bhattacharya, and V. S. Jakhar,
 > **"NeuroCardilex: A Machine Learning Framework for Cardiovascular Disease Prediction,"**
@@ -255,7 +255,7 @@ If this work is useful to you, please cite it — GitHub's **"Cite this reposito
 
 ---
 
-## 👥 Authors
+## Authors
 
 | | Role |
 |---|---|
@@ -267,12 +267,12 @@ Department of Computing Technologies, **SRM Institute of Science and Technology*
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 NeuroCardilex is a **research and educational project**. It is **not** a medical device and must not
 be used for diagnosis or treatment decisions. Always consult a qualified healthcare professional.
 
-## 📜 License
+## License
 
 Code is released under the [MIT License](LICENSE). The dataset is the public
 [Kaggle Cardiovascular Disease dataset](https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset)
